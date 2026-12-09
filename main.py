@@ -4,10 +4,10 @@ from pathlib import Path
 
 def entry_text():
     parts = []
-    parts.append("Dad made our Wi-Fi password ")
-    parts.append("24 characters to impress hackers, ")
-    parts.append("then reads it aloud to every ")
-    parts.append("delivery driver at the door.")
+    parts.append("Our Airbnb password sat ")
+    parts.append("on page 39 of the house manual, ")
+    parts.append("between 'no parties' and ")
+    parts.append("the checkout we'd already missed.")
     return "".join(parts)
 
 
